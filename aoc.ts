@@ -83,11 +83,14 @@ const formatTime = (ms: number) => {
 };
 
 console.log(styleText("bold", `Day ${dir}`), styleText("dim", `(${mode})`));
+process.stdout.write("");
 
 const one = await run(partOne);
 const oneTime = styleText("dim", formatTime(one.ms));
 console.log(`Part one: ${styleText("green", `${one.result}`)} (${oneTime})`);
+process.stdout.write("");
 
 const two = await run(partTwo);
 const twoTime = styleText("dim", formatTime(two.ms));
 console.log(`Part two: ${styleText("green", `${two.result}`)} (${twoTime})`);
+process.stdout.write("");
